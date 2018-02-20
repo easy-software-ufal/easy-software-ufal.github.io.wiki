@@ -1,5 +1,8 @@
+# Welcome
+Easy is a study group in the Computing Institute (IC/UFAL) which meets on weekly basis. The meeting consists of reading/discussing papers and presenting research status.
+
 **When? Where?** <br>
-Regularly on Fridays, at 11 a.m., at CEPETEC/IC
+Regularly on Fridays, at 11 a.m., at Computing Institute
 
 ### Next Meeting:
 
