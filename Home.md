@@ -1,4 +1,5 @@
-**When? Where?**Regularly on Fridays, at 11 a.m., at CEPETEC/IC
+**When? Where?** <br>
+Regularly on Fridays, at 11 a.m., at CEPETEC/IC
 
 ### Next Meeting:
 
