@@ -5,7 +5,7 @@
 
 | | | |
 |-|-|-|
-|13:55h - 14:00h|	Opening	Márcio Ribeiro / Baldoino Fonseca|
+|13:55h - 14:00h|	Opening	|Márcio Ribeiro / Baldoino Fonseca|
 |14:00h - 14:30h|	Avoiding Useless Mutants	|Leonardo Fernandes|
 |14:30h - 15:00h|	Combining: Mutation Testing and PROSE Machine Learning to Predict Useless Mutants|	Márcio Guimarães|
 |15:00h - 15:30h|	Mutation Operators for Java Annotations	|José Carlos Viana|
@@ -23,7 +23,7 @@
 
 | | | |
 |-|-|-|
-|08:30h - 09:00h |	Opening	Márcio Ribeiro| |
+|08:30h - 09:00h |	Opening	|Márcio Ribeiro |
 |09:00h - 10:00h |	Finding Resource Manipulation Bugs in Linux Code|	Andrzej Wasowski|
 |10:00h - 10:30h |	Coffee Break	| |
 |10:30h - 11:30h |	Investigating Misunderstanding Code Patterns in Software Projects|	Flávio Medeiros|
@@ -37,8 +37,8 @@
 
 | | | |
 |-|-|-|
-|08:30h - 09:00h | Opening Márcio Ribeiro |
-|09:00h - 10:00h | Gender differences and bias in open source: Pull request acceptance of women versus men |	|Emerson Murphy-Hill	|
+|08:30h - 09:00h | Opening | Márcio Ribeiro |
+|09:00h - 10:00h | Gender differences and bias in open source: Pull request acceptance of women versus men | Emerson Murphy-Hill	|
 |10:00h - 10:30h | Coffee Break	|
 |10:30h - 11:30h | Avoiding Useless Mutants |	Leonardo Fernandes|
 |11:30h - 12:30h | Discussion Meetings	|
