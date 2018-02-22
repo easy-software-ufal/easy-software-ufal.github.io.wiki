@@ -19,7 +19,7 @@
 **Andrzej Wasowski, IT University in Copenhagen (ITU) and**<br>
 **Emerson Murphy-Hill, North Carolina State University (NCSU)**<br>
 
-**Friday, September 15th**
+**September, 15th, 2017**
 
 | | | |
 |-|-|-|
@@ -33,7 +33,7 @@
 |15:30h - 16:00h |	Coffee Break	| |
 |16:00h - 17:00h |	Dependability Assessment with Fault Injection: the cases of NoSQL and Mesos|	Luis Ventura|
 
-**Saturday, September 16th**
+**September, 16th, 2017**
 
 | | | |
 |-|-|-|
