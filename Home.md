@@ -1,1 +1,1 @@
-Welcome to the easy wiki!
+Welcome to our wiki!
