@@ -1,7 +1,7 @@
 Easy (Engineering and Systems Group) is a study group in the Computing Institute (IC/UFAL) which meets on weekly basis. The meeting consists of reading/discussing papers and presenting research status.
 
 **When? Where?** <br>
-Regularly on Tuesdays, at 10 a.m., at Computing Institute
+Regularly on Thursdays, at 10:30 a.m., at Computing Institute
 
 ### Next Meeting:
 
