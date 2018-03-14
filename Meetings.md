@@ -9,7 +9,7 @@ Regularly on Thursdays, at 10:30 a.m., at Computing Institute
 **Location:** Auditorium <br>
 **Leader:** Pedro Matheus and José Carlos Viana <br>
 **Theme:** Presentation: Mutation Operators for Java Annotations <br>
-**Abstract:** .
+**Abstract:** Presentation of current research work for mutation testing for Java Annotations.
 
 ## 2018 Meetings
 |Date      |Theme                                                                    |Leader                   |
