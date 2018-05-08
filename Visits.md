@@ -1,3 +1,19 @@
+**Gustavo Pinto, Universidade Federal do Pará (UFPA)**
+
+**May, 10th, 2018**
+
+| | | |
+|-|-|-|
+|10:55h - 11:00h| Opening| Márcio Ribeiro / Baldoino Fonseca|
+|11:00h - 12:00h| Research Status| Gustavo Pinto|
+|14:00h - 15:00h| Avoiding Useless Mutants| Leonardo Fernandes|
+|15:00h - 15:30h| Avoiding Redundant Mutants |Leonardo Fernandes|
+|15:30h - 16:00h| Mutation Operators for Annotations| Pedro Pinheiro|
+|16:00h - 17:00h| Influence of Technical and Social Factors for Introducing Bugs|Filipe Falcão|
+|17:00h - 18:00h| On the Relation between Software History and Bugs| Jairo Souza|
+
+***
+
 **Alessandro Garcia, Potifícia Universidade Católica do Rio de Janeiro (PUC-Rio) and**<br>
 **Rohit Gheyi, Universidade Federal de Campina Grande (UFCG)**
 
