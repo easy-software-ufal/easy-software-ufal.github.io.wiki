@@ -5,11 +5,11 @@ Regularly on Thursdays, at 10:30 a.m., at Computing Institute
 
 ### Next Meeting:
 
-**Date:** ...<br>
+**Date:** 24/05/2018<br>
 **Location:** Auditorium <br>
-**Leader:** ... <br>
-**Theme:** ... <br>
-**Abstract:** ...
+**Leader:** Leonardo Fernandes <br>
+**Theme:** Are Mutation Scores Correlated with Real Fault Detection? ([link](http://orbilu.uni.lu/handle/10993/34950))<br>
+**Abstract:** *Empirical validation of software testing studies is increasingly relying on mutants. This practice is motivated by the strong correlation between mutant scores and real fault detection that is reported in the literature. In contrast, our study shows that correlations are the results of the confounding effects of the test suite size. In particular, we investigate the relation between two independent variables, mutation score and test suite size, with one dependent variable the detection of (real) faults. We use two data sets, CoreBench and Defects4J, with large C and Java programs and real faults and provide evidence that all correlations between mutation scores and real fault detection are weak when controlling for test suite size. We also find that both independent variables significantly influence the dependent one, with significantly better fits, but overall with relative low prediction power. By measuring the fault detection capability of the top ranked, according to mutation score, test suites (opposed to randomly selected test suites of the same size), we find that achieving higher mutation scores improves significantly the fault detection. Taken together, our data suggest that mutants provide good guidance for improving the fault detection of test suites, but their correlation with fault detection are weak.*<br>
 
 ## 2018 Meetings
 |Date      |Theme                                        |Leader                   |File              |
@@ -21,3 +21,4 @@ Regularly on Thursdays, at 10:30 a.m., at Computing Institute
 |19/04/2018|Testing Exception Scenarios|Leonardo Fernandes|[presentation](https://www.dropbox.com/s/oyf04ffeo3laqqo/Testing%20%20Exception%20Scenarios.pdf?dl=0)|
 |26/04/2018|On the Relation between Software History and Bugs|Gabriel Nunes and Jairo Souza|[presentation](https://www.dropbox.com/s/nmh4jvu3zrey3e5/On%20the%20Relation%20Between%20Software%20History%20and%20Its%20Bugs.pdf?dl=0)|
 |03/05/2018|Redundant Mutants|Márcio Augusto Guimarães|[presentation](https://docs.google.com/presentation/d/1gHLoiogiLb_V00-XHwsckzk0jsvazxPHtKRDEPR_NhE/edit?usp=sharing)|
+|10/05/2018|Redundant Mutants|Márcio Augusto Guimarães|[presentation](https://docs.google.com/presentation/d/1gHLoiogiLb_V00-XHwsckzk0jsvazxPHtKRDEPR_NhE/edit?usp=sharing)|
