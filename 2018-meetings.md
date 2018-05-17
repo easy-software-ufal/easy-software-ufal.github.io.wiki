@@ -7,3 +7,4 @@
 |19/04/2018|Testing Exception Scenarios|Leonardo Fernandes|[presentation](https://www.dropbox.com/s/oyf04ffeo3laqqo/Testing%20%20Exception%20Scenarios.pdf?dl=0)|
 |26/04/2018|On the Relation between Software History and Bugs|Gabriel Nunes and Jairo Souza|[presentation](https://www.dropbox.com/s/nmh4jvu3zrey3e5/On%20the%20Relation%20Between%20Software%20History%20and%20Its%20Bugs.pdf?dl=0)|
 |03/05/2018|Redundant Mutants|Márcio Augusto Guimarães|[presentation](https://docs.google.com/presentation/d/1gHLoiogiLb_V00-XHwsckzk0jsvazxPHtKRDEPR_NhE/edit?usp=sharing)|
+|10/05/2018|Redundant Mutants|Márcio Augusto Guimarães|[presentation](https://docs.google.com/presentation/d/1gHLoiogiLb_V00-XHwsckzk0jsvazxPHtKRDEPR_NhE/edit?usp=sharing)|
