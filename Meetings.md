@@ -6,7 +6,7 @@ Regularly on Thursdays, at 10:30 a.m., at Computing Institute
 ### Next Meeting:
 
 **Date:** 14/06/2018<br>
-**Location:** Auditorium <br>
+**Location:** Auditorium - CEPETEC <br>
 **Leader:** Caio Barbosa <br>
 **Theme:** Who Gets a Patch Accepted First? Comparing the Contributions of Employees and Volunteers - Next Steps ([link](https://docs.google.com/presentation/d/1Pz0JTmL7QHFjrSAm2nBEBZSqyIdgboeRQxIUORg-_Y4/edit#slide=id.g35f391192_00))<br>
 
