@@ -22,3 +22,5 @@ Regularly on Thursdays, at 10:30 a.m., at Computing Institute
 |26/04/2018|On the Relation between Software History and Bugs|Gabriel Nunes and Jairo Souza|[presentation](https://www.dropbox.com/s/nmh4jvu3zrey3e5/On%20the%20Relation%20Between%20Software%20History%20and%20Its%20Bugs.pdf?dl=0)|
 |03/05/2018|Redundant Mutants|Márcio Augusto Guimarães|[presentation](https://docs.google.com/presentation/d/1gHLoiogiLb_V00-XHwsckzk0jsvazxPHtKRDEPR_NhE/edit?usp=sharing)|
 |10/05/2018|Redundant Mutants|Márcio Augusto Guimarães|[presentation](https://docs.google.com/presentation/d/1gHLoiogiLb_V00-XHwsckzk0jsvazxPHtKRDEPR_NhE/edit?usp=sharing)|
+|24/05/2018|Are Mutation Scores Correlated with Real Fault Detection?|Papadakis et al.|[paper](https://orbilu.uni.lu/bitstream/10993/34950/1/ICSE-main18b%20%281%29.pdf)
+|07/06/2018|How Do Developers Understand Bug-introducing Changes?|Jairo Souza|[presentation](https://drive.google.com/open?id=18A_DxFlBSWfC4y2U1TVd-1K17F0Y_1ZV)
