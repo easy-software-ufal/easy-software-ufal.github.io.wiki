@@ -1,1 +1,1 @@
-Welcome to our wiki!
+Welcome to our wiki! You can find details about previous and future meetings at the [[Meetings|Meetings]] page. Moreover, details from previous and future visits from colleagues to our research group can be found at the [[Visits|Visits]] page.
