@@ -5,10 +5,10 @@ Regularly on Thursdays, at 10:30 a.m., at Computing Institute
 
 ### Next Meeting:
 
-**Date:** 14/06/2018<br>
+**Date:** 12/07/2018<br>
 **Location:** Auditorium - CEPETEC <br>
-**Leader:** Caio Barbosa <br>
-**Theme:** Who Gets a Patch Accepted First? Comparing the Contributions of Employees and Volunteers - Next Steps ([link](https://docs.google.com/presentation/d/1Pz0JTmL7QHFjrSAm2nBEBZSqyIdgboeRQxIUORg-_Y4/edit#slide=id.g35f391192_00))<br>
+**Leader:** Romero Malaquias <br>
+**Theme:** Variability through the Eyes of the Programmer ([link](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7961502))<br>
 
 ## 2018 Meetings
 |Date      |Theme                                        |Leader                   |File              |
