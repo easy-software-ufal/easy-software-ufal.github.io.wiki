@@ -5,10 +5,10 @@ Regularly on Thursdays, at 10:30 a.m., at Computing Institute
 
 ### Next Meeting:
 
-**Date:** 12/07/2018<br>
+**Date:** 19/07/2018<br>
 **Location:** Auditorium - CEPETEC <br>
-**Leader:** Romero Malaquias <br>
-**Theme:** Variability through the Eyes of the Programmer ([link](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7961502))<br>
+**Leader:** Jairo Souza <br>
+**Theme:** How Do Software Engineers Understand Code Changes?  ([link](https://www.cse.ust.hk/~hunkim/papers/tao-fse2012.pdf))<br>
 
 ## 2018 Meetings
 |Date      |Theme                                        |Leader                   |File              |
@@ -24,3 +24,4 @@ Regularly on Thursdays, at 10:30 a.m., at Computing Institute
 |24/05/2018|Are Mutation Scores Correlated with Real Fault Detection?|Leonardo Fernandes|[paper](https://orbilu.uni.lu/bitstream/10993/34950/1/ICSE-main18b%20%281%29.pdf)|
 |07/06/2018|How Do Developers Understand Bug-introducing Changes?|Jairo Souza|[presentation](https://drive.google.com/open?id=18A_DxFlBSWfC4y2U1TVd-1K17F0Y_1ZV)|
 |14/06/2018|Who Gets a Patch Accepted First? Comparing the Contributions of Employees and Volunteers - Next Steps|Caio Barbosa|[presentation](https://docs.google.com/presentation/d/1Pz0JTmL7QHFjrSAm2nBEBZSqyIdgboeRQxIUORg-_Y4/edit#slide=id.g35f391192_00)|
+|12/07/2018|Variability through the Eyes of the Programmer|Romero Malaquias|[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7961502)|
