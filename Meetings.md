@@ -7,8 +7,8 @@ Regularly on Thursdays, at 10:30 a.m., at Computing Institute
 
 **Date:** 09/08/2018<br>
 **Location:** Auditorium - CEPETEC <br>
-**Leader:** Leonardo <br>
-**Theme:** Mutation Test  ([link](https://))<br>
+**Leader:** Leonardo Fernandes <br>
+**Theme:** Avoiding Useless Mutants - New Rules ([link](https://))<br>
 
 ## 2018 Meetings
 |Date      |Theme                                        |Leader                   |File              |
