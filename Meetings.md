@@ -5,10 +5,10 @@ Regularly on Thursdays, at 10:30 a.m., at Computing Institute
 
 ### Next Meeting:
 
-**Date:** 09/08/2018<br>
+**Date:** --/--/----<br>
 **Location:** Auditorium - CEPETEC <br>
-**Leader:** Leonardo Fernandes <br>
-**Theme:** Avoiding Useless Mutants - New Rules ([link](https://))<br>
+**Leader:** To be defined <br>
+**Theme:** To be defined ([link](https://))<br>
 
 ## 2018 Meetings
 |Date      |Theme                                        |Leader                   |File              |
@@ -26,3 +26,4 @@ Regularly on Thursdays, at 10:30 a.m., at Computing Institute
 |14/06/2018|Who Gets a Patch Accepted First? Comparing the Contributions of Employees and Volunteers - Next Steps|Caio Barbosa|[presentation](https://docs.google.com/presentation/d/1Pz0JTmL7QHFjrSAm2nBEBZSqyIdgboeRQxIUORg-_Y4/edit#slide=id.g35f391192_00)|
 |12/07/2018|Variability through the Eyes of the Programmer|Romero Malaquias|[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7961502)|
 |02/08/2018|Information Needs for Recognizing Bug-introducing Changes|Jairo Souza|[presentation](https://drive.google.com/file/d/1a-nO0AjL1UuZuimSw7sgaVf8dw3cUkDp/view?usp=sharing)|
+|09/08/2018|Avoiding Useless Mutants - New Rules |Leonardo Fernandes|[presentation](https://drive.google.com/file/d/1O1sAfP_OaFthXx39rP3BFmrm7Kya9yyn/view?usp=sharing)|
